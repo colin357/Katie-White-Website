@@ -46,7 +46,7 @@
   if (calc) {
     const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
     const out = (name) => $(`[data-out="${name}"]`);
-    const TAX_RATE = 0.011; // annual, of home price
+    const TAX_RATE = 0.0195; // annual, of home price
     const INSURANCE_RATE = 0.0035; // annual, of home price
     const PMI_RATE = 0.005; // annual, of loan amount, when < 20% down
 
